@@ -271,7 +271,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
 .g-psiko{background:#f3e8fb;color:#7a2ea0}.g-narko{background:#5c1111;color:#fff}.g-jamu{background:#eef5e1;color:#557218}.g-supl{background:#eef0f2;color:#4b5563}
 .s-ok{background:#e3f5ec;color:#12805c}.s-warn{background:var(--warn-b);color:var(--warn)}.s-dang{background:var(--dang-b);color:var(--dang)}.s-info{background:var(--info-b);color:var(--info)}.s-mut{background:#eef0f2;color:#4b5563}
 
-.alert{border-radius:10px;padding:12px 14px;font-size:14px;display:flex;gap:10px;align-items:flex-start}
+.alert{border-radius:10px;padding:12px 14px;font-size:14px;display:block;line-height:1.5}
 .alert.info{background:var(--info-b);color:#173f7a}.alert.warn{background:var(--warn-b);color:#6a3f00}.alert.dang{background:var(--dang-b);color:#7a1810}.alert.ok{background:var(--g-l);color:var(--g-d)}
 
 .items{display:flex;flex-direction:column;gap:10px}
@@ -927,7 +927,7 @@ function countUp() {
   $$('[data-val]').forEach(el => {
     const target = +el.dataset.val, fmt = el.dataset.fmt === 'rp' ? rp : num;
     if (!window.gsap || reduced) { el.textContent = fmt(target); return; }
-    const o = { v: 0 }; gsap.to(o, { v: target, duration: 1, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(o.v); } });
+    const o = { v: 0 }; gsap.to(o, { v: target, duration: 1, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(Math.round(o.v)); }, onComplete: () => { el.textContent = fmt(target); } });
   });
 }
 function downloadFile(name, text, type = 'text/csv') {
@@ -1666,9 +1666,11 @@ function rPengaturan() {
 /* ---------- mulai ---------- */
 (async () => {
   sb.auth.onAuthStateChange((ev) => { if (ev === 'SIGNED_OUT') { S.me = null; } });
+  const h0 = location.hash;
+  if (!h0.startsWith('#/')) route();
   const { data } = await sb.auth.getSession();
   if (data.session) await enter();
-  route();
+  else route();
 })();
 })();
 
