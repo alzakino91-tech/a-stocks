@@ -330,6 +330,42 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
 .doc .ttd .sign{height:70px}
 .doc .meta{font-size:11pt;margin:6px 0}
 
+/* ========== Aksen emas (elegan, hanya sebagai hiasan) ========== */
+:root{--gold:#b8913a;--gold-d:#8a6a22;--gold-l:#f7f0df;--gold-m:#e2cd9b}
+.gdot{color:var(--gold);font-weight:800}
+.logo{box-shadow:inset 0 0 0 1.5px rgba(184,145,58,.85)}
+.brand.light .logo{box-shadow:inset 0 0 0 1.5px var(--gold)}
+.lnav{border-bottom-color:rgba(184,145,58,.35)}
+.hero-tag{box-shadow:inset 0 0 0 1px var(--gold-m)}
+.hero-tag .dot{background:var(--gold)!important}
+.sec-title::after{content:"";display:block;width:44px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold-m));margin-top:14px}
+.cta .sec-title::after,.sec-title.center::after{margin-left:auto;margin-right:auto}
+.lfoot{border-top:2px solid var(--gold)}
+.side{box-shadow:inset -1px 0 0 rgba(184,145,58,.45)}
+.side-ap{color:var(--gold-m)}
+#menu a.on{box-shadow:inset 3px 0 0 var(--gold)}
+.top h1::after{content:"";display:block;width:36px;height:3px;border-radius:2px;background:var(--gold);margin-top:8px}
+.kpi.g{border-top-color:var(--gold)}
+.kpi.g strong{color:var(--gold-d)}
+.card{border-top:1px solid rgba(184,145,58,.18)}
+
+/* matriks ABC-VEN */
+.mx-wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+.mx{display:grid;grid-template-columns:110px repeat(3,minmax(0,1fr));gap:6px}
+.mx-h{font-size:12.5px;font-weight:700;color:var(--mut);display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+.mx-c{border-radius:10px;padding:10px 8px;text-align:center;display:flex;flex-direction:column;gap:2px;border:1px solid var(--line)}
+.mx-c b{font-size:18px}.mx-c span{font-size:13px;font-weight:600}.mx-c small{font-size:11.5px;opacity:.8}
+.mx-c.s-dang{background:var(--dang-b);color:var(--dang)}.mx-c.s-warn{background:var(--warn-b);color:var(--warn)}.mx-c.s-ok{background:var(--g-l);color:var(--g-d)}
+.mx-leg{display:flex;flex-direction:column;gap:10px}
+.mx-leg p{font-size:13px;color:var(--ink2);margin-top:4px}
+.kpi .sub{margin-top:2px}
+@media(max-width:900px){.mx-wrap{grid-template-columns:1fr}.mx{grid-template-columns:80px repeat(3,minmax(0,1fr))}}
+.pnum{color:var(--gold-m)}
+.fcard:hover{border-color:var(--gold-m)}
+.fic{box-shadow:inset 0 0 0 1px var(--gold-m)}
+.fcard.wide{grid-column:1/-1;background:linear-gradient(90deg,var(--gold-l),#fff 70%);border-color:var(--gold-m)}
+.fcard.wide .fic{background:var(--gold);color:#fff}
+
 </style>
 </head>
 <body>
@@ -339,7 +375,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
   <header class="lnav">
     <a class="brand" href="#" aria-label="A.Stocks beranda">
       <span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span>
-      <span class="brand-t">A.Stocks</span>
+      <span class="brand-t">A<b class="gdot">.</b>Stocks</span>
     </a>
     <nav class="lnav-links">
       <a href="#fitur" data-scroll>Fitur</a>
@@ -430,6 +466,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
         <article class="fcard"><span class="fic">⚖</span><h3>Stok opname</h3><p>Bandingkan stok sistem dengan hitungan fisik. Selisih baru disesuaikan setelah disetujui apoteker.</p></article>
         <article class="fcard"><span class="fic">⌫</span><h3>Obat ED dan pemusnahan</h3><p>Pisahkan obat ED atau rusak, retur ke PBF atau musnahkan, lalu cetak berita acaranya.</p></article>
         <article class="fcard"><span class="fic">▤</span><h3>Laporan</h3><p>Laporan stok dan nilai persediaan, mutasi per periode, penjualan, serta laporan narkotika dan psikotropika.</p></article>
+        <article class="fcard wide"><span class="fic">◆</span><h3>Analisis ABC-VEN</h3><p>Kelas A, B, C dihitung otomatis dari nilai pemakaian, digabung dengan kategori Vital, Esensial, Non-esensial menjadi prioritas pengadaan.</p></article>
       </div>
     </div>
   </section>
@@ -501,7 +538,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
 
   <footer class="lfoot">
     <div class="wrap lfoot-in">
-      <span class="brand"><span class="logo sm" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span><span class="brand-t">A.Stocks</span></span>
+      <span class="brand"><span class="logo sm" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span><span class="brand-t">A<b class="gdot">.</b>Stocks</span></span>
       <span>Dibuat oleh Alzaqino Amarsenda · Manajemen Logistik Farmasi · 2026</span>
       <span>Versi 1.0</span>
     </div>
@@ -511,7 +548,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
 <!-- ============ MASUK / DAFTAR ============ -->
 <div id="auth" hidden>
   <div class="auth-side">
-    <a class="brand light" href="#" aria-label="Kembali ke beranda"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span><span class="brand-t">A.Stocks</span></a>
+    <a class="brand light" href="#" aria-label="Kembali ke beranda"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span><span class="brand-t">A<b class="gdot">.</b>Stocks</span></a>
     <h2>Sistem logistik apotek</h2>
     <p>Satu akun Apoteker untuk satu apotek. TTK bergabung dengan kode undangan dari Apoteker.</p>
     <a class="back" href="#">← Kembali ke halaman perkenalan</a>
@@ -564,7 +601,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
 <div id="app" hidden>
   <aside class="side" id="side">
     <div class="side-head">
-      <span class="brand light"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span><span class="brand-t">A.Stocks</span></span>
+      <span class="brand light"><span class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M27 14h10v13h13v10H37v13H27V37H14V27h13z" fill="currentColor"/></svg></span><span class="brand-t">A<b class="gdot">.</b>Stocks</span></span>
       <button class="side-close" id="sideClose" aria-label="Tutup menu">×</button>
     </div>
     <p class="side-ap" id="sideApotek"></p>
@@ -663,11 +700,13 @@ function confirmBox(title, text, okLabel = 'Ya, lanjutkan', danger = false) {
 
 /* ---------- golongan & satuan ---------- */
 const GOL = { 'Obat bebas': 'g-bebas', 'Obat bebas terbatas': 'g-terbatas', 'Obat keras': 'g-keras', 'Psikotropika': 'g-psiko', 'Narkotika': 'g-narko', 'Obat tradisional (jamu)': 'g-jamu', 'Suplemen kesehatan': 'g-supl' };
+const VEN = { V: ['Vital', 's-dang'], E: ['Esensial', 's-info'], N: ['Non-esensial', 's-mut'] };
+const venBadge = v => { const x = VEN[v] || VEN.E; return `<span class="bdg nodot ven ${x[1]}" title="${x[0]}">${v || 'E'} · ${x[0]}</span>`; };
 const golBadge = (g, owa) => `<span class="bdg ${GOL[g] || ''}">${esc(g)}</span>${owa ? ' <span class="bdg nodot s-info">OWA</span>' : ''}`;
 const isNP = g => g === 'Narkotika' || g === 'Psikotropika';
-const BENTUK = ['Tablet', 'Kaplet', 'Kapsul', 'Sirup', 'Suspensi', 'Serbuk', 'Salep', 'Krim', 'Gel', 'Tetes mata', 'Tetes telinga', 'Injeksi', 'Lainnya'];
-const SATUAN = ['tablet', 'kaplet', 'kapsul', 'sachet', 'botol', 'tube', 'ampul', 'vial', 'pcs'];
-const RAK = ['A1 · Etalase tablet bebas', 'A2 · Etalase serbuk & cairan', 'A3 · Etalase suplemen', 'B1 · Rak obat keras oral', 'B2 · Rak obat keras topikal', 'LN · Lemari narkotika', 'LP · Lemari psikotropika', 'K · Karantina ED/rusak'];
+const BENTUK = ['Tablet', 'Kaplet', 'Kapsul', 'Sirup', 'Suspensi', 'Serbuk', 'Salep', 'Krim', 'Gel', 'Tetes mata', 'Tetes telinga', 'Injeksi', 'Inhaler', 'Lainnya'];
+const SATUAN = ['tablet', 'kaplet', 'kapsul', 'sachet', 'botol', 'tube', 'ampul', 'vial', 'inhaler', 'pcs'];
+const RAK = ['A1 · Etalase tablet bebas', 'A2 · Etalase serbuk & cairan', 'A3 · Etalase suplemen', 'B1 · Rak obat keras oral', 'B2 · Rak obat keras topikal', 'B3 · Kotak obat gawat darurat', 'LN · Lemari narkotika', 'LP · Lemari psikotropika', 'K · Karantina ED/rusak'];
 
 function unitsOf(o) {
   const u = [{ v: 1, l: o.satuan }];
@@ -1039,10 +1078,10 @@ function rObat() {
       ${isApt() ? '<button class="btn btn-primary" id="oAdd">+ Tambah obat</button>' : ''}
     </div>
     ${!isApt() ? '<div class="alert info" style="margin-bottom:12px">Data obat hanya dapat ditambah atau diubah oleh Apoteker.</div>' : ''}
-    ${table(['Obat', 'Golongan', '#Stok', '#Minimum', 'Rak', '#Harga jual', 'Status', ''], list.map(o => {
+    ${table(['Obat', 'Golongan', 'VEN', '#Stok', '#Minimum', 'Rak', '#Harga jual', 'Status', ''], list.map(o => {
       const s = o.aktif ? statusStok(o) : ['Nonaktif', 's-mut'];
       return `<tr class="${o.aktif ? '' : 'off'}">${td('Obat', `<b>${obatNama(o)}</b><span class="sub">${esc(o.bentuk || '')} · ${esc(o.satuan_box)} isi ${o.isi_box} ${esc(o.satuan)}</span>`)}
-        ${td('Golongan', golBadge(o.golongan, o.owa))}${td('Stok', qtyText(o, stokOf(o.id)), 'n')}${td('Minimum', num(o.stok_min) + ' ' + esc(o.satuan), 'n')}
+        ${td('Golongan', golBadge(o.golongan, o.owa))}${td('VEN', venBadge(o.ven))}${td('Stok', qtyText(o, stokOf(o.id)), 'n')}${td('Minimum', num(o.stok_min) + ' ' + esc(o.satuan), 'n')}
         ${td('Rak', esc((o.rak || '–').split(' · ')[0]))}${td('Harga jual', `${rp(o.harga_jual)}<span class="sub">per ${esc(o.satuan_jual)}</span>`, 'n')}
         ${td('Status', `<span class="bdg ${s[1]}">${s[0]}</span>`)}
         <td class="act"><button class="btn btn-ghost btn-sm" data-kartu="${o.id}">Kartu stok</button>${isApt() ? ` <button class="btn btn-ghost btn-sm" data-edit="${o.id}">Ubah</button> ${o.aktif ? `<button class="btn btn-ghost btn-sm" data-off="${o.id}">Nonaktifkan</button>` : `<button class="btn btn-ghost btn-sm" data-on="${o.id}">Aktifkan</button>`}${used.has(o.id) ? '' : ` <button class="btn btn-ghost btn-sm" style="color:var(--dang)" data-del="${o.id}">Hapus</button>`}` : ''}</td></tr>`;
@@ -1059,13 +1098,15 @@ function rObat() {
   $$('[data-del]').forEach(b => b.onclick = async () => { const o = obatById(b.dataset.del); if (await confirmBox('Hapus obat permanen?', `<b>${obatNama(o)}</b> belum punya transaksi, jadi bisa dihapus permanen. Tindakan ini tidak bisa dibatalkan.`, 'Hapus permanen', true)) { if (await rpc('hapus_obat', { p_id: o.id }, 'Obat dihapus.')) refresh(); } });
 }
 function obatForm(o) {
-  const e = o || { nama: '', kekuatan: '', bentuk: 'Tablet', golongan: 'Obat bebas', owa: false, satuan: 'tablet', satuan_jual: 'strip', isi_jual: 10, satuan_box: 'box', isi_box: 100, harga_beli: 0, harga_jual: 0, stok_min: 0, rak: '', keterangan: '' };
+  const e = o || { nama: '', kekuatan: '', bentuk: 'Tablet', golongan: 'Obat bebas', owa: false, satuan: 'tablet', satuan_jual: 'strip', isi_jual: 10, satuan_box: 'box', isi_box: 100, harga_beli: 0, harga_jual: 0, stok_min: 0, rak: '', keterangan: '', ven: 'E' };
   const m = Number(S.apotek.margin || 20);
   openModal(`<h3>${o ? 'Ubah data obat' : 'Tambah obat'}</h3>
   <form id="fo" class="aform">
     <div class="grid2"><label>Nama obat<input id="fNama" required value="${esc(e.nama)}" placeholder="Contoh: Sanmol"></label><label>Kekuatan<input id="fKek" value="${esc(e.kekuatan || '')}" placeholder="Contoh: 500 mg"></label></div>
     <div class="grid2"><label>Bentuk sediaan<select id="fBentuk">${BENTUK.map(b => `<option${b === e.bentuk ? ' selected' : ''}>${b}</option>`).join('')}</select></label>
       <label>Golongan<select id="fGol">${Object.keys(GOL).map(g => `<option${g === e.golongan ? ' selected' : ''}>${g}</option>`).join('')}</select></label></div>
+    <label>Kategori VEN (tingkat kepentingan klinis)<select id="fVen">${Object.entries(VEN).map(([k, [l]]) => `<option value="${k}"${k === (e.ven || 'E') ? ' selected' : ''}>${k} · ${l}</option>`).join('')}</select></label>
+    <p class="hint" style="margin-top:-6px">V: obat penyelamat nyawa/gawat darurat, wajib selalu tersedia · E: terapi utama penyakit terbanyak · N: obat penunjang (simtomatik ringan, suplemen, jamu).</p>
     <label class="chk" id="owaWrap"><input type="checkbox" id="fOwa"${e.owa ? ' checked' : ''}> Termasuk Obat Wajib Apotek (OWA): boleh diserahkan Apoteker tanpa resep</label>
     <div class="grid3"><label>Satuan terkecil<input id="fSat" list="dlSat" required value="${esc(e.satuan)}"></label>
       <label>Satuan jual<input id="fSatJ" list="dlSatJ" required value="${esc(e.satuan_jual)}"></label>
@@ -1080,7 +1121,7 @@ function obatForm(o) {
       <label>Lokasi rak<input id="fRak" list="dlRak" value="${esc(e.rak || '')}" placeholder="Pilih atau ketik"></label></div>
     <label>Keterangan (komposisi, pabrik, dll.)<textarea id="fKet">${esc(e.keterangan || '')}</textarea></label>
     <datalist id="dlSat">${SATUAN.map(s => `<option>${s}</option>`).join('')}</datalist>
-    <datalist id="dlSatJ"><option>strip</option><option>tablet</option><option>kapsul</option><option>botol</option><option>sachet</option><option>tube</option></datalist>
+    <datalist id="dlSatJ"><option>strip</option><option>tablet</option><option>kapsul</option><option>botol</option><option>sachet</option><option>tube</option><option>ampul</option><option>inhaler</option></datalist>
     <datalist id="dlBox"><option>box</option><option>botol</option><option>dus</option></datalist>
     <datalist id="dlRak">${RAK.map(r => `<option>${r}</option>`).join('')}</datalist>
     <div class="modal-actions"><button type="button" class="btn btn-ghost" data-close>Batal</button><button class="btn btn-primary" type="submit">Simpan</button></div>
@@ -1102,7 +1143,7 @@ function obatForm(o) {
         owa: $('#fGol', b).value === 'Obat keras' && $('#fOwa', b).checked, satuan: $('#fSat', b).value.trim(), satuan_jual: $('#fSatJ', b).value.trim(),
         isi_jual: Math.max(1, parseInt($('#fIsiJ', b).value, 10) || 1), satuan_box: $('#fBox', b).value.trim(), isi_box: Math.max(1, parseInt($('#fIsiB', b).value, 10) || 1),
         harga_jual: Math.max(0, Math.round(+$('#fJual', b).value || 0)), harga_beli: Math.max(0, Math.round(+$('#fBeli', b).value || 0)),
-        stok_min: Math.max(0, Math.round((+$('#fMin', b).value || 0) * (+$('#fMinU', b).value || 1))), rak: $('#fRak', b).value.trim() || null, keterangan: $('#fKet', b).value.trim() || null
+        stok_min: Math.max(0, Math.round((+$('#fMin', b).value || 0) * (+$('#fMinU', b).value || 1))), rak: $('#fRak', b).value.trim() || null, keterangan: $('#fKet', b).value.trim() || null, ven: $('#fVen', b).value
       };
       if (!row.nama || !row.satuan || !row.satuan_jual || !row.satuan_box) return toast('Lengkapi nama obat dan satuan.', true);
       if (row.isi_box < row.isi_jual) return toast('Isi kemasan besar tidak boleh lebih kecil dari isi satuan jual.', true);
@@ -1507,11 +1548,11 @@ function printSP(s) {
    ========================================================= */
 function rLaporan() {
   const tab = S.prefill.lapTab || 'stok';
-  const tabs = [['stok', 'Stok & nilai persediaan'], ['mutasi', 'Mutasi per periode'], ['jual', 'Penjualan'], ['np', 'Narkotika & psikotropika']];
+  const tabs = [['stok', 'Stok & nilai persediaan'], ['mutasi', 'Mutasi per periode'], ['jual', 'Penjualan'], ['np', 'Narkotika & psikotropika'], ['abcven', 'Analisis ABC-VEN']];
   V().innerHTML = `<section class="card"><div class="card-h"><div class="seg" id="lTab">${tabs.map(([k, l]) => `<button data-t="${k}" class="${k === tab ? 'on' : ''}">${l}</button>`).join('')}</div>
     <div class="row"><button class="btn btn-ghost btn-sm" id="lCsv">Unduh CSV</button><button class="btn btn-ghost btn-sm" id="lPrint">Cetak</button></div></div><div id="lBody"></div></section>`;
   $$('#lTab button').forEach(b => b.onclick = () => { S.prefill.lapTab = b.dataset.t; rLaporan(); });
-  ({ stok: lapStok, mutasi: lapMutasi, jual: lapJual, np: lapNP })[tab]();
+  ({ stok: lapStok, mutasi: lapMutasi, jual: lapJual, np: lapNP, abcven: lapABCVEN })[tab]();
 }
 function setLap(html, csvRows, csvName, printHtml) {
   $('#lBody').innerHTML = html;
@@ -1564,6 +1605,63 @@ function lapJual() {
     `<h2>LAPORAN PENJUALAN</h2><p class="meta" style="text-align:center">Periode ${tglPanjang(f.dari)} s.d. ${tglPanjang(f.sampai)}</p><p class="meta">Total ${rp(sum(ps))} · Resep ${rp(sum(by('resep')))} · Bebas ${rp(sum(by('bebas')))} · OWA ${rp(sum(by('owa')))}</p><table><thead><tr><th>Nomor</th><th>Tanggal</th><th>Jenis</th><th>Pasien</th><th>Total</th><th>Petugas</th></tr></thead><tbody>${ps.map(p => `<tr><td>${esc(p.no)}</td><td>${tgl(p.tanggal)}</td><td>${p.jenis}</td><td>${esc(p.pasien || '')}</td><td class="n">${rp(p.total)}</td><td>${esc(p.user_nama)}</td></tr>`).join('')}</tbody></table>`);
   const setF = () => { S.prefill.lapJual = { dari: $('#jDari').value, sampai: $('#jSampai').value }; lapJual(); };
   $('#jDari').onchange = setF; $('#jSampai').onchange = setF;
+}
+const PRIORITAS = { AV: 'I', AE: 'I', AN: 'I', BV: 'I', CV: 'I', BE: 'II', BN: 'II', CE: 'II', CN: 'III' };
+const PRI_INFO = {
+  I: ['Prioritas I', 's-dang', 'Pantau stok tiap minggu, tetapkan stok pengaman, pesan sebelum mencapai stok minimum. Obat vital tidak boleh kosong.'],
+  II: ['Prioritas II', 's-warn', 'Periksa stok berkala (bulanan), pesan sesuai rata-rata pemakaian.'],
+  III: ['Prioritas III', 's-ok', 'Pengawasan sederhana; pengadaan dapat ditunda atau dibatasi bila anggaran terbatas.']
+};
+function hitungABCVEN(basis, dari, sampai) {
+  const aktif = S.obat.filter(o => o.aktif);
+  const pakai = {};
+  if (basis === 'pakai') S.pengeluaran.filter(p => p.status === 'selesai' && p.tanggal >= dari && p.tanggal <= sampai)
+    .forEach(p => p.items.forEach(i => { pakai[i.obat_id] = (pakai[i.obat_id] || 0) + Number(i.qty); }));
+  const rows = aktif.map(o => {
+    const q = basis === 'pakai' ? (pakai[o.id] || 0) : stokValid(o.id);
+    return { o, q, h: hargaKecil(o, 'beli'), v: q * hargaKecil(o, 'beli') };
+  }).sort((a, b) => b.v - a.v || a.o.nama.localeCompare(b.o.nama));
+  const tot = rows.reduce((a, r) => a + r.v, 0);
+  let cum = 0;
+  rows.forEach(r => {
+    r.p = tot ? r.v / tot * 100 : 0; cum += r.p; r.cum = tot ? Math.min(cum, 100) : 100;
+    r.abc = !tot || r.v === 0 ? 'C' : (r.cum <= 80.0001 || r.cum - r.p < 0.0001) ? 'A' : r.cum <= 95.0001 ? 'B' : 'C';
+    r.ven = r.o.ven || 'E'; r.kom = r.abc + r.ven; r.pri = PRIORITAS[r.kom];
+  });
+  return { rows, tot };
+}
+function lapABCVEN() {
+  const f = S.prefill.lapAV || { basis: 'pakai', dari: addDays(today(), -30), sampai: today() };
+  const { rows, tot } = hitungABCVEN(f.basis, f.dari, f.sampai);
+  const cnt = (k, v) => rows.filter(r => r[k] === v);
+  const sumv = a => a.reduce((x, r) => x + r.v, 0);
+  const pct = a => tot ? dec(sumv(a) / tot * 100) + '%' : '0%';
+  const cell = (a, v) => { const k = a + v, n = rows.filter(r => r.kom === k).length, p = PRIORITAS[k]; return `<div class="mx-c ${PRI_INFO[p][1]}"><b>${k}</b><span>${n} obat</span><small>${PRI_INFO[p][0]}</small></div>`; };
+  const basisTxt = f.basis === 'pakai' ? `nilai pemakaian (jumlah keluar × harga beli) periode ${tglPanjang(f.dari)} s.d. ${tglPanjang(f.sampai)}` : `nilai persediaan saat ini (stok layak pakai × harga beli) per ${tglPanjang(today())}`;
+  const kosong = !tot;
+  setLap(`<div class="row" style="margin-bottom:12px;align-items:flex-end">
+      <label>Dasar perhitungan<select id="avB"><option value="pakai"${f.basis === 'pakai' ? ' selected' : ''}>Nilai pemakaian (penjualan)</option><option value="stok"${f.basis === 'stok' ? ' selected' : ''}>Nilai persediaan (stok)</option></select></label>
+      ${f.basis === 'pakai' ? `<label>Dari<input type="date" id="avD" value="${f.dari}"></label><label>Sampai<input type="date" id="avS" value="${f.sampai}"></label>` : ''}
+    </div>
+    <div class="alert info" style="margin-bottom:14px">Kelas ABC dihitung otomatis dari ${basisTxt}: <b>A</b> sampai 80% kumulatif, <b>B</b> sampai 95%, <b>C</b> sisanya. Kategori <b>VEN</b> ditetapkan Apoteker di menu Data Obat. Keduanya digabung menjadi matriks prioritas pengadaan.</div>
+    ${kosong ? `<div class="alert warn" style="margin-bottom:14px">Belum ada ${f.basis === 'pakai' ? 'penjualan' : 'stok'} pada periode ini, sehingga semua obat masuk kelas C. Pilih periode lain atau gunakan dasar "Nilai persediaan".</div>` : ''}
+    <div class="kpis" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:14px">
+      ${['A', 'B', 'C'].map(k => `<div class="kpi"><small>Kelas ${k} · ${cnt('abc', k).length} obat</small><strong>${pct(cnt('abc', k))}</strong><span class="sub">dari total ${rp(tot)}</span></div>`).join('')}
+    </div>
+    <div class="mx-wrap">
+      <div class="mx"><div class="mx-h"></div><div class="mx-h">V · Vital</div><div class="mx-h">E · Esensial</div><div class="mx-h">N · Non-esensial</div>
+        ${['A', 'B', 'C'].map(a => `<div class="mx-h">Kelas ${a}</div>${cell(a, 'V')}${cell(a, 'E')}${cell(a, 'N')}`).join('')}</div>
+      <div class="mx-leg">${['I', 'II', 'III'].map(p => `<div><span class="bdg nodot ${PRI_INFO[p][1]}">${PRI_INFO[p][0]} · ${cnt('pri', p).length} obat</span><p>${PRI_INFO[p][2]}</p></div>`).join('')}</div>
+    </div>
+    ${table(['No', 'Obat', 'VEN', `#${f.basis === 'pakai' ? 'Pemakaian' : 'Stok'}`, '#Harga satuan', '#Nilai', '#%', '#% kumulatif', 'ABC', 'Kombinasi', 'Prioritas'], rows.map((r, i) => `<tr>${td('No', i + 1)}${td('Obat', obatNama(r.o))}${td('VEN', venBadge(r.ven))}${td(f.basis === 'pakai' ? 'Pemakaian' : 'Stok', num(r.q) + ' ' + esc(r.o.satuan), 'n')}${td('Harga satuan', rp(r.h), 'n')}${td('Nilai', rp(r.v), 'n')}${td('%', dec(r.p), 'n')}${td('% kumulatif', dec(r.cum), 'n')}${td('ABC', `<b>${r.abc}</b>`)}${td('Kombinasi', `<b>${r.kom}</b>`)}${td('Prioritas', `<span class="bdg nodot ${PRI_INFO[r.pri][1]}">${r.pri}</span>`)}</tr>`), { empty: 'Belum ada obat aktif.', foot: `<tfoot><tr><td colspan="5">Total</td><td class="n">${rp(tot)}</td><td class="n">100</td><td colspan="4"></td></tr></tfoot>` })}
+    <p class="hint" style="margin-top:10px">Matriks prioritas: I = AV, AE, AN, BV, CV · II = BE, BN, CE · III = CN. Semakin lama sistem dipakai, semakin akurat hasilnya karena data pemakaian bertambah.</p>`,
+    [['No', 'Obat', 'VEN', 'Jumlah', 'Satuan', 'Harga satuan', 'Nilai', '%', '% kumulatif', 'ABC', 'Kombinasi', 'Prioritas']].concat(rows.map((r, i) => [i + 1, r.o.nama + ' ' + (r.o.kekuatan || ''), r.ven, r.q, r.o.satuan, Math.round(r.h), Math.round(r.v), r.p.toFixed(2), r.cum.toFixed(2), r.abc, r.kom, r.pri])),
+    `analisis-abc-ven-${today()}.csv`,
+    `<h2>ANALISIS ABC-VEN</h2><p class="meta" style="text-align:center">Dasar: ${basisTxt}</p><table><thead><tr><th>No</th><th>Obat</th><th>VEN</th><th>Jumlah</th><th>Nilai</th><th>%</th><th>% kum.</th><th>ABC</th><th>Kombinasi</th><th>Prioritas</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${i + 1}</td><td>${obatNama(r.o)}</td><td>${r.ven}</td><td class="n">${num(r.q)} ${esc(r.o.satuan)}</td><td class="n">${rp(r.v)}</td><td class="n">${dec(r.p)}</td><td class="n">${dec(r.cum)}</td><td>${r.abc}</td><td>${r.kom}</td><td>${r.pri}</td></tr>`).join('')}<tr><td colspan="4"><b>Total</b></td><td class="n"><b>${rp(tot)}</b></td><td colspan="5"></td></tr></tbody></table>
+    <p class="meta">Prioritas I (AV, AE, AN, BV, CV): ${cnt('pri', 'I').length} obat · Prioritas II (BE, BN, CE): ${cnt('pri', 'II').length} obat · Prioritas III (CN): ${cnt('pri', 'III').length} obat</p>
+    <div class="ttd"><div></div><div><p>Apoteker Penanggung Jawab</p><div class="sign"></div><p>(${esc(S.apotek.apoteker || '')})</p></div></div>`);
+  const setF = () => { S.prefill.lapAV = { basis: $('#avB').value, dari: $('#avD') ? $('#avD').value : f.dari, sampai: $('#avS') ? $('#avS').value : f.sampai }; lapABCVEN(); };
+  $('#avB').onchange = setF; if ($('#avD')) { $('#avD').onchange = setF; $('#avS').onchange = setF; }
 }
 function lapNP() {
   const bln = S.prefill.lapNP || today().slice(0, 7);
