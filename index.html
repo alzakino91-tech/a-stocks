@@ -899,7 +899,7 @@ async function enter() {
   return true;
 }
 $('#btnLogout').addEventListener('click', async () => {
-  await sb.auth.signOut(); S.me = null; $('#navCta').textContent = 'Masuk'; location.hash = '#masuk'; toast('Anda sudah keluar.');
+  const { error: eOut } = await sb.auth.signOut(); if (eOut) await sb.auth.signOut({ scope: 'local' }); try { localStorage.removeItem('astocks-auth'); } catch (_) {} S.me = null; $('#navCta').textContent = 'Masuk'; location.hash = '#masuk'; toast('Anda sudah keluar.');
 });
 
 /* ---------- router ---------- */
